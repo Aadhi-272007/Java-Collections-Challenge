@@ -1,6 +1,4 @@
 import java.util.ArrayList;
-
-/** Task list manager that demonstrates ArrayList operations. */
 public class ArrayListManager {
     private final ArrayList<String> tasks = new ArrayList<>();
     private final InputHandler input;
