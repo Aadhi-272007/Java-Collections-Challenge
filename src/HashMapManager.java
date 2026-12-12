@@ -1,7 +1,5 @@
 import java.util.HashMap;
 import java.util.Map;
-
-/** Student record manager that demonstrates HashMap operations. */
 public class HashMapManager {
     private final HashMap<Integer, String> students = new HashMap<>();
     private final InputHandler input;
