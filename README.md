@@ -70,6 +70,5 @@ Queue is empty. No customer to serve.
 ```
 
 ## Author
-- Name: <your name>
-- Program: AI/ML, Rajalakshmi Engineering College
-- GitHub: <your GitHub link>
+- Name: THARUN AADHITHYA S A
+- GitHub: https://github.com/Aadhi-272007/Java-Collections-Challenge
